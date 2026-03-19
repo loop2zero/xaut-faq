@@ -1,0 +1,29 @@
+# Fonts and media assets
+assets/
+
+# OS files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# IDE
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# temporary files
+*.tmp
+*.temp
+*.log
+
+# Jekyll / GitHub Pages
+_site/
+.sass-cache/
+.jekyll-cache/
+
+# Build outputs (if using static site generator)
+dist/
+build/
+public/
