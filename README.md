@@ -15,19 +15,61 @@ This repository contains comprehensive FAQ documentation about XAUT (Tether Gold
 ```
 xaut-faq/
 ├── docs/
-│   ├── en/          # English documentation
+│   ├── en/          # English documentation (hierarchical structure)
 │   │   ├── README.md
 │   │   ├── 01-what-is-digital-gold.md
-│   │   ├── 02-what-is-xaut.md
-│   │   ├── 03-price-pegging-mechanism.md
-│   │   ├── 04-gold-storage-location.md
-│   │   ├── 05-custodians.md
-│   │   ├── 06-audit-mechanism.md
-│   │   ├── 07-physical-redemption.md
-│   │   ├── 08-comparison-with-gold-etf-paxg.md
+│   │   ├── 02-what-is-xaut/           # Main topic with sub-pages
+│   │   │   ├── README.md
+│   │   │   ├── xaut-and-gold-relationship.md
+│   │   │   ├── issuing-entity.md
+│   │   │   ├── launch-date.md
+│   │   │   ├── token-contract.md
+│   │   │   ├── gold-ratio.md
+│   │   │   ├── minimum-unit.md
+│   │   │   ├── total-supply.md
+│   │   │   └── exchanges-liquidity.md
+│   │   ├── 03-price-pegging/
+│   │   │   ├── README.md
+│   │   │   ├── why-follows-gold.md
+│   │   │   ├── premium-discount.md
+│   │   │   └── price-determination.md
+│   │   ├── 04-gold-storage/
+│   │   │   ├── README.md
+│   │   │   ├── gold-bar-specs.md
+│   │   │   ├── bar-numbering.md
+│   │   │   ├── bars-to-tokens.md
+│   │   │   └── how-to-verify.md
+│   │   ├── 05-custodians/
+│   │   │   ├── README.md
+│   │   │   ├── custodian-responsibilities.md
+│   │   │   ├── custody-model.md
+│   │   │   ├── ownership-structure.md
+│   │   │   └── ownership-equivalence.md
+│   │   ├── 06-audit/
+│   │   │   ├── README.md
+│   │   │   ├── audit-frequency.md
+│   │   │   ├── audit-contents.md
+│   │   │   └── how-to-view-reports.md
+│   │   ├── 07-redemption/
+│   │   │   ├── README.md
+│   │   │   ├── minimum-redemption.md
+│   │   │   ├── redemption-process.md
+│   │   │   ├── redemption-fees.md
+│   │   │   └── physical-delivery.md
+│   │   ├── 08-comparison/
+│   │   │   ├── README.md
+│   │   │   ├── vs-physical-gold.md
+│   │   │   ├── vs-gold-etf.md
+│   │   │   ├── vs-paxg.md
+│   │   │   └── vs-paper-gold.md
 │   │   ├── 09-gold-attributes.md
-│   │   ├── 10-price-formation.md
-│   │   ├── 11-lbma.md
+│   │   ├── 10-price-formation/
+│   │   │   ├── README.md
+│   │   │   ├── price-factors.md
+│   │   │   └── spot-vs-futures.md
+│   │   ├── 11-lbma/
+│   │   │   ├── README.md
+│   │   │   └── good-delivery-standard.md
 │   │   ├── 12-storage-countries.md
 │   │   ├── 13-usage-restrictions.md
 │   │   └── faq/
@@ -37,33 +79,45 @@ xaut-faq/
 │   │       ├── long-term-holding.md
 │   │       ├── suitable-for-beginners.md
 │   │       └── relationship-with-usdt.md
-│   └── zh/          # Chinese documentation
-│       ├── README.md
-│       ├── 01-what-is-digital-gold.md
-│       ├── 02-what-is-xaut.md
-│       └── ... (same structure as English)
+│   └── zh/          # Chinese documentation (same structure)
 ├── assets/          # Images and media files
-├── SUMMARY.md       # GitBook table of contents
+├── SUMMARY.md       # GitBook table of contents (English)
+├── SUMMARY.zh.md    # GitBook table of contents (Chinese)
 └── README.md        # This file
 ```
 
 ## 📚 Content / 内容
 
-### Main Documentation / 主要文档
+### Introduction / 介绍
 
 | Topic | English | 中文 |
 |-------|---------|------|
 | What is Digital Gold | [EN](docs/en/01-what-is-digital-gold.md) | [ZH](docs/zh/01-what-is-digital-gold.md) |
-| What is XAUT? | [EN](docs/en/02-what-is-xaut.md) | [ZH](docs/zh/02-what-is-xaut.md) |
-| Price Pegging Mechanism | [EN](docs/en/03-price-pegging-mechanism.md) | [ZH](docs/zh/03-price-pegging-mechanism.md) |
-| Gold Storage Location | [EN](docs/en/04-gold-storage-location.md) | [ZH](docs/zh/04-gold-storage-location.md) |
-| Custodians | [EN](docs/en/05-custodians.md) | [ZH](docs/zh/05-custodians.md) |
-| Audit Mechanism | [EN](docs/en/06-audit-mechanism.md) | [ZH](docs/zh/06-audit-mechanism.md) |
-| Physical Redemption | [EN](docs/en/07-physical-redemption.md) | [ZH](docs/zh/07-physical-redemption.md) |
-| Comparison (Gold/ETF/PAXG) | [EN](docs/en/08-comparison-with-gold-etf-paxg.md) | [ZH](docs/zh/08-comparison-with-gold-etf-paxg.md) |
-| Gold Attributes | [EN](docs/en/09-gold-attributes.md) | [ZH](docs/zh/09-gold-attributes.md) |
-| Price Formation | [EN](docs/en/10-price-formation.md) | [ZH](docs/zh/10-price-formation.md) |
-| LBMA | [EN](docs/en/11-lbma.md) | [ZH](docs/zh/11-lbma.md) |
+| What is XAUT? | [EN](docs/en/02-what-is-xaut/) | [ZH](docs/zh/02-what-is-xaut/) |
+
+### XAUT Fundamentals / XAUT 基础
+
+| Topic | English | 中文 |
+|-------|---------|------|
+| Price Pegging Mechanism | [EN](docs/en/03-price-pegging/) | [ZH](docs/zh/03-price-pegging/) |
+| Gold Storage Location | [EN](docs/en/04-gold-storage/) | [ZH](docs/zh/04-gold-storage/) |
+| Custodians | [EN](docs/en/05-custodians/) | [ZH](docs/zh/05-custodians/) |
+| Audit Mechanism | [EN](docs/en/06-audit/) | [ZH](docs/zh/06-audit/) |
+| Physical Redemption | [EN](docs/en/07-redemption/) | [ZH](docs/zh/07-redemption/) |
+
+### Comparisons & Analysis / 对比与分析
+
+| Topic | English | 中文 |
+|-------|---------|------|
+| XAUT vs Gold/ETF/PAXG | [EN](docs/en/08-comparison/) | [ZH](docs/zh/08-comparison/) |
+| Gold's Three Attributes | [EN](docs/en/09-gold-attributes.md) | [ZH](docs/zh/09-gold-attributes.md) |
+| Price Formation | [EN](docs/en/10-price-formation/) | [ZH](docs/zh/10-price-formation/) |
+
+### Industry Knowledge / 行业知识
+
+| Topic | English | 中文 |
+|-------|---------|------|
+| What is LBMA? | [EN](docs/en/11-lbma/) | [ZH](docs/zh/11-lbma/) |
 | Storage Countries | [EN](docs/en/12-storage-countries.md) | [ZH](docs/zh/12-storage-countries.md) |
 | Usage Restrictions | [EN](docs/en/13-usage-restrictions.md) | [ZH](docs/zh/13-usage-restrictions.md) |
 
@@ -83,14 +137,14 @@ xaut-faq/
 ### Reading Online / 在线阅读
 
 Documentation is available on GitBook:
-- [English Version](https://goldfin-faq.gitbook.io/xaut-faq-en) (TODO: Add link)
-- [中文版](https://goldfin-faq.gitbook.io/xaut-faq-zh) (TODO: Add link)
+- [English Version](https://goldfin-faq.gitbook.io/xaut-faq-en)
+- [中文版](https://goldfin-faq.gitbook.io/xaut-faq-zh)
 
 ### Local Development / 本地开发
 
 ```bash
 # Clone the repository
-git clone https://github.com/goldfin-finance/xaut-faq.git
+git clone https://github.com/loop2zero/xaut-faq.git
 
 # Navigate to the repository
 cd xaut-faq
@@ -101,8 +155,16 @@ xdg-open docs/en/README.md  # Linux
 start docs/en/README.md  # Windows
 ```
 
+## 📊 Statistics / 统计
+
+- **Total Pages**: 50+ documentation pages
+- **Languages**: English & Chinese (双语)
+- **Structure**: Hierarchical with sub-pages (层级结构)
+- **Format**: Markdown (GitBook compatible)
+
 ## 📦 Future Plans / 未来计划
 
+- [x] Restructure with hierarchical sub-pages
 - [ ] Build a bilingual website using Next.js or VitePress
 - [ ] Add search functionality
 - [ ] Implement language switcher
@@ -128,4 +190,4 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ---
 
-**Last Updated / 最后更新**: 2026-03-15
+**Last Updated / 最后更新**: 2026-03-20
