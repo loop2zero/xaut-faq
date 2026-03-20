@@ -93,31 +93,31 @@ xaut-faq/
 | Topic | English | 中文 |
 |-------|---------|------|
 | What is Digital Gold | [EN](docs/en/01-what-is-digital-gold.md) | [ZH](docs/zh/01-what-is-digital-gold.md) |
-| What is XAUT? | [EN](docs/en/02-what-is-xaut/README.md) | [ZH](docs/zh/02-what-is-xaut.md) |
+| What is XAUT? | [EN](docs/en/02-what-is-xaut/README.md) | [ZH](docs/zh/02-what-is-xaut/README.md) |
 
 ### XAUT Fundamentals / XAUT 基础
 
 | Topic | English | 中文 |
 |-------|---------|------|
-| Price Pegging Mechanism | [EN](docs/en/03-price-pegging/README.md) | [ZH](docs/zh/03-price-pegging-mechanism.md) |
-| Gold Storage Location | [EN](docs/en/04-gold-storage/README.md) | [ZH](docs/zh/04-gold-storage-location.md) |
-| Custodians | [EN](docs/en/05-custodians/README.md) | [ZH](docs/zh/05-custodians.md) |
-| Audit Mechanism | [EN](docs/en/06-audit/README.md) | [ZH](docs/zh/06-audit-mechanism.md) |
-| Physical Redemption | [EN](docs/en/07-redemption/README.md) | [ZH](docs/zh/07-physical-redemption.md) |
+| Price Pegging Mechanism | [EN](docs/en/03-price-pegging/README.md) | [ZH](docs/zh/03-price-pegging/README.md) |
+| Gold Storage Location | [EN](docs/en/04-gold-storage/README.md) | [ZH](docs/zh/04-gold-storage/README.md) |
+| Custodians | [EN](docs/en/05-custodians/README.md) | [ZH](docs/zh/05-custodians/README.md) |
+| Audit Mechanism | [EN](docs/en/06-audit/README.md) | [ZH](docs/zh/06-audit/README.md) |
+| Physical Redemption | [EN](docs/en/07-redemption/README.md) | [ZH](docs/zh/07-redemption/README.md) |
 
 ### Comparisons & Analysis / 对比与分析
 
 | Topic | English | 中文 |
 |-------|---------|------|
-| XAUT vs Gold/ETF/PAXG | [EN](docs/en/08-comparison/README.md) | [ZH](docs/zh/08-comparison-with-gold-etf-paxg.md) |
+| XAUT vs Gold/ETF/PAXG | [EN](docs/en/08-comparison/README.md) | [ZH](docs/zh/08-comparison/README.md) |
 | Gold's Three Attributes | [EN](docs/en/09-gold-attributes.md) | [ZH](docs/zh/09-gold-attributes.md) |
-| Price Formation | [EN](docs/en/10-price-formation/README.md) | [ZH](docs/zh/10-price-formation.md) |
+| Price Formation | [EN](docs/en/10-price-formation/README.md) | [ZH](docs/zh/10-price-formation/README.md) |
 
 ### Industry Knowledge / 行业知识
 
 | Topic | English | 中文 |
 |-------|---------|------|
-| What is LBMA? | [EN](docs/en/11-lbma/README.md) | [ZH](docs/zh/11-lbma.md) |
+| What is LBMA? | [EN](docs/en/11-lbma/README.md) | [ZH](docs/zh/11-lbma/README.md) |
 | Storage Countries | [EN](docs/en/12-storage-countries.md) | [ZH](docs/zh/12-storage-countries.md) |
 | Usage Restrictions | [EN](docs/en/13-usage-restrictions.md) | [ZH](docs/zh/13-usage-restrictions.md) |
 
