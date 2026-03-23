@@ -1,55 +1,5 @@
 # Countries and Regions for Gold Storage
 
-<<<<<<< HEAD
-Major gold storage locations typically feature: political and legal stability, mature precious metals financial infrastructure, and well-established professional vault and insurance systems.
-
-## Common Global Gold Storage Locations
-
-### Switzerland
-- **Global hub** for precious metals custody and refining
-- Mature vault systems
-- Political neutrality
-- Strong privacy laws
-- **XAUT's gold is stored here**
-
-### United Kingdom (London)
-- Important **spot trading and delivery center**
-- LBMA headquarters
-- Historical gold market
-- Deep liquidity
-
-### Singapore
-- **Key Asian node** for precious metals finance
-- Growing warehousing infrastructure
-- Strategic location
-- Business-friendly regulations
-
-### United States
-- Concentrated reserves
-- COMEX futures market
-- Financial infrastructure
-- Regulatory oversight
-
-## Why Location Matters
-
-### For XAUT Specifically
-- Swiss storage provides:
-  - Political stability
-  - Legal protection
-  - Professional infrastructure
-  - International recognition
-
-### For Gold Investors
-Storage location affects:
-- Security
-- Accessibility
-- Regulatory environment
-- Jurisdictional risk
-
-## XAUT Storage
-
-XAUT official information emphasizes that its gold is stored in **Swiss vault systems**.
-=======
 Major gold storage locations typically feature **political and legal stability**, **mature precious metals financial infrastructure**, and **well-established professional vault and insurance systems**.
 
 ## Global Gold Storage Hubs
@@ -88,18 +38,12 @@ When evaluating gold storage locations, consider:
 4. **Insurance**: Available coverage for stored precious metals
 5. **Accessibility**: Ease of access for audits and redemptions
 6. **Tax Environment**: Favorable tax treatment for precious metals
->>>>>>> 32a33c24fed16a405e111d5b3fe7b3093e8b764d
 
 ---
 
 **Related Topics:**
-<<<<<<< HEAD
 - [Gold Storage Location](04-gold-storage/README.md)
 - [Custodians](05-custodians/README.md)
 - [LBMA](11-lbma/README.md)
-=======
-- [Gold Storage Location](04-gold-storage-location.md)
-- [Custodians](05-custodians.md)
->>>>>>> 32a33c24fed16a405e111d5b3fe7b3093e8b764d
 
 **中文版:** [黄金存储的国家和地区](../zh/12-storage-countries.md)

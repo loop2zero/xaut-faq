@@ -3,7 +3,6 @@
 ## Introduction
 
 - [What is Digital Gold?](docs/en/01-what-is-digital-gold.md)
-<<<<<<< HEAD
 - [What is XAUT?](docs/en/02-what-is-xaut/README.md)
   - [XAUT and Gold Relationship](docs/en/02-what-is-xaut/xaut-and-gold-relationship.md)
   - [Issuing Entity](docs/en/02-what-is-xaut/issuing-entity.md)
@@ -56,27 +55,6 @@
 
 - [What is LBMA?](docs/en/11-lbma/README.md)
   - [Good Delivery Standard](docs/en/11-lbma/good-delivery-standard.md)
-=======
-- [What is XAUT?](docs/en/02-what-is-xaut.md)
-
-## XAUT Fundamentals
-
-- [Price Pegging Mechanism](docs/en/03-price-pegging-mechanism.md)
-- [Gold Storage Location](docs/en/04-gold-storage-location.md)
-- [Custodians](docs/en/05-custodians.md)
-- [Audit Mechanism](docs/en/06-audit-mechanism.md)
-- [Physical Redemption](docs/en/07-physical-redemption.md)
-
-## Comparisons & Analysis
-
-- [XAUT vs Physical Gold/ETF/PAXG](docs/en/08-comparison-with-gold-etf-paxg.md)
-- [Gold's Three Attributes](docs/en/09-gold-attributes.md)
-- [Price Formation](docs/en/10-price-formation.md)
-
-## Industry Knowledge
-
-- [What is LBMA?](docs/en/11-lbma.md)
->>>>>>> 32a33c24fed16a405e111d5b3fe7b3093e8b764d
 - [Gold Storage Countries](docs/en/12-storage-countries.md)
 - [Usage Restrictions](docs/en/13-usage-restrictions.md)
 
